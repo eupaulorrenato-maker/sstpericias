@@ -1,0 +1,30 @@
+# Souza & Macedo | Engenharia e Psicologia
+
+> Consultoria tecnica em Seguranca e Saude no Trabalho (SST), assistencia tecnica em pericias trabalhistas e avaliacoes psicologicas, com atendimento presencial em Feira de Santana e regiao (BA) para empresas, advogados e atendimentos individuais.
+
+## Paginas principais
+
+- [Pagina inicial](https://souzamacedosst.com.br/): Portal institucional apresentando SST, pericias trabalhistas, avaliacoes psicologicas e equipe tecnica.
+- [Sobre a Souza & Macedo](https://souzamacedosst.com.br/sobre): Historia, pilares de atuacao, responsaveis tecnicos (Wilden Matos Macedo CREA 75047 e Tayla Souza Macedo CRP 03/7301) e atendimento presencial em Feira de Santana e regiao.
+- [Todas as solucoes](https://souzamacedosst.com.br/solucoes): Visao geral das tres frentes de atendimento e comparativo por perfil de solicitante.
+- [Perguntas frequentes](https://souzamacedosst.com.br/faq): Central categorizada de duvidas sobre SST, pericias, psicologia e atendimento.
+- [Contato e orcamento](https://souzamacedosst.com.br/contato): Formulario de solicitacao, telefones oficiais, WhatsApp (75) 99188-1666 e endereco no Edificio Premier, Sala 1004.
+- [Politica de privacidade](https://souzamacedosst.com.br/privacidade): Informacoes sobre tratamento de dados pessoais conforme a LGPD.
+
+## Paginas dedicadas de servicos
+
+- [Engenharia de Seguranca e SST](https://souzamacedosst.com.br/solucoes/engenharia-sst): Detalhamento de PGR (NR-01), PCMSO (NR-07), LTCAT, laudos de insalubridade (NR-15) e periculosidade (NR-16), adequacao as NRs e eSocial, palestras e SIPAT.
+- [Pericias trabalhistas e suporte juridico](https://souzamacedosst.com.br/solucoes/pericias-trabalhistas): Elaboracao de quesitos estrategicos, acompanhamento presencial de pericia in loco e analise ou impugnacao de laudos periciais.
+- [Avaliacoes psicologicas](https://souzamacedosst.com.br/solucoes/avaliacoes-psicologicas): Avaliacoes psicossociais ocupacionais para NR-01, NR-10, NR-33 e NR-35, avaliacoes clinicas e avaliacao psicologica para porte de arma de fogo.
+
+## Artigos tecnicos
+
+- [Blog de artigos tecnicos](https://souzamacedosst.com.br/artigos): Indice de artigos sobre SST, NRs, pericias trabalhistas e psicologia ocupacional.
+- [Camara fria e adicional de insalubridade](https://souzamacedosst.com.br/artigos/camara-fria-e-adicional-de-insalubridade): Criterios tecnicos da NR-15 analisados em ambientes refrigerados e eficacia de EPIs.
+- [PGR, PCMSO, LTCAT e eSocial](https://souzamacedosst.com.br/artigos/pgr-pcmso-ltcat-e-esocial-conformidade): Integracao de programas e laudos ocupacionais para manter conformidade legal.
+- [Suporte tecnico juridico em pericias trabalhistas](https://souzamacedosst.com.br/artigos/suporte-tecnico-juridico-em-pericias-trabalhistas): Papel dos quesitos estrategicos, acompanhamento in loco e impugnacao tecnica.
+- [Avaliacoes psicossociais nas NR-01, NR-10, NR-33 e NR-35](https://souzamacedosst.com.br/artigos/avaliacoes-psicossociais-nr01-nr10-nr33-nr35): Atuacao da psicologia nas atividades criticas e nos riscos psicossociais.
+
+## Optional
+
+- [Versao completa para LLMs](https://souzamacedosst.com.br/llms-full.txt): Resumo integral em texto simples com servicos, registros ativos e canais oficiais.
