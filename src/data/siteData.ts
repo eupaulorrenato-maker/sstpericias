@@ -47,7 +47,7 @@ export const IMAGES = {
     src: heroBannerImg,
     width: 1344,
     height: 756,
-    alt: 'Engenheiro de Segurança do Trabalho realizando medição técnica em planta industrial',
+    alt: 'Profissionais de Engenharia de Segurança do Trabalho e Psicologia analisando documentos técnicos e equipamento de medição com vista para planta industrial',
   },
   aboutDesk: {
     src: aboutDeskImg,
