@@ -47,7 +47,7 @@ export const IMAGES = {
     src: heroBannerImg,
     width: 1344,
     height: 756,
-    alt: 'Profissionais de Engenharia de Segurança do Trabalho e Psicologia analisando documentos técnicos e equipamento de medição com vista para planta industrial',
+    alt: 'Sala técnica corporativa com vista para planta industrial, capacete de segurança, medidor acústico calibrado, pasta pericial e caderno de psicologia',
   },
   aboutDesk: {
     src: aboutDeskImg,

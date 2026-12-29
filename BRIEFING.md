@@ -23,13 +23,13 @@
 - **Cargo / Atuação:** Engenheiro de Segurança do Trabalho
 - **Registro:** `CREA 75047`
 - **Formação e Experiência:** Engenheiro de Produção com pós-graduação em Engenharia de Segurança do Trabalho; **17 anos de experiência em indústria**.
-- **Foto profissional:** Usuário vai providenciar (usar espaço elegante reservado / retrato clean sem inventar pessoa ou bio falsa).
+- **Foto profissional:** Não exibir retratos ou pessoas no site (preferência dos sócios — usar monogramas institucionais e fotografia arquitetônica/técnica sem pessoas).
 
 ### Tayla Souza Macedo
 - **Cargo / Atuação:** Psicóloga
 - **Registro:** `CRP 03/7301`
 - **Formação / Pós-graduações / Resumo profissional:** *Ainda não informado — não inventar cursos, pós-graduações ou tempo de experiência específico.*
-- **Foto profissional:** Usuário vai providenciar.
+- **Foto profissional:** Não exibir retratos ou pessoas no site (preferência dos sócios).
 
 ## 4. Serviços Oferecidos
 

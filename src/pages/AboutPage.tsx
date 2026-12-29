@@ -147,7 +147,7 @@ export const AboutPage: React.FC = () => {
                       />
                     ) : (
                       <div
-                        aria-label={`Espaço reservado para foto profissional de ${member.name}`}
+                        aria-label={`Identificação de ${member.name}`}
                         className="flex h-24 w-24 shrink-0 flex-col items-center justify-center rounded-[18px] border border-[#E5A429]/45 bg-[#0F355C] text-center"
                       >
                         <span className="text-[24px] font-extrabold text-[#E5A429]">
